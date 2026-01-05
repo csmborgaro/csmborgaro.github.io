@@ -1,0 +1,9 @@
+version: '3'
+services:
+  techfolio:
+    build: .
+    container_name: techfolio
+    ports:
+      - "80:4000"
+    volumes:
+      - .:/srv/jekyll
